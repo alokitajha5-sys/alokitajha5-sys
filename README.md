@@ -2,7 +2,7 @@
 
 Quantitative policy researcher working on climate, agriculture, and child health. I build reproducible, auditable data pipelines and quasi-experimental analyses that inform government decision-making, mainly in low- and middle-income countries.
 
-I work across the research-and-policy interface: nearly a decade of applied quantitative work (impact evaluation, survey research, geospatial linkage, large-scale DHS processing) paired with public administration training at the Hertie School, Berlin. Based in Berlin, with extensive field research experience across rural and tribal India.
+I work across the research-and-policy interface: nearly a decade of applied quantitative work (impact evaluation, survey research, geospatial linkage, large-scale DHS processing) paired with public administration training at the Hertie School, Berlin. Extensive field research experience across rural and tribal India.
 
 ## Research and methods
 - **Climate–health–nutrition linkages:** exposure–outcome analysis for child nutrition at district and household level
